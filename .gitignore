@@ -1,6 +1,9 @@
-".env" 
-"__pycache__/" 
-"*.mp4" 
-"*.webm" 
-"*.wav" 
-"*.mp3" 
+venv/
+__pycache__/
+*.pyc
+.env
+test_video.mp4
+test_speech.mp4
+*.wav
+*.mp4
+*.webm

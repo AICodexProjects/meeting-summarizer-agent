@@ -1,0 +1,8 @@
+streamlit
+av==18.1.0
+ctranslate2
+tokenizers
+faster-whisper
+moviepy
+openai
+python-dotenv
