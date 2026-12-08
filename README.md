@@ -46,9 +46,8 @@ storage.py — работа с базой данных: сохранение в�
 📸 Демонстрация работы (видео)
 Процесс работы приложения записан на видео (Google Drive, доступ по ссылке):
 
-*   [Демонстрация 1 (ручная загрузка и облако)](https://drive.google.com/file/d/1foPVTw072iOZ-i92B4aatyX_ivB58mlM/view?usp=sharing)
-*   [Демонстрация 2 (обработка и панель управления)](https://drive.google.com/file/d/15Nej3hYLWbdyhP6zLl4AfRxNpU0oHXX8/view?usp=sharing)
-
+1. Ручная загрузка и облако: https://drive.google.com/file/d/1foPVTw072iOZ-i92B4aatyX_ivB58mlM/view?usp=sharing
+2. Обработка и панель управления: https://drive.google.com/file/d/15Nej3hYLWbdyhP6zLl4AfRxNpU0oHXX8/view?usp=sharing
 💡 Особенности реализации
 Один пайплайн на два источника: и ручная загрузка, и импорт по ссылке вызывают run_pipeline(video_path, source, source_url).
 
