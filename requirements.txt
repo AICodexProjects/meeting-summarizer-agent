@@ -6,3 +6,5 @@ faster-whisper
 moviepy
 openai
 python-dotenv
+requests
+supabase
